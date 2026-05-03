@@ -1,0 +1,46 @@
+# ── Node ─────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Vite build ────────────────────────────────────────────────
+dist/
+dist-ssr/
+*.local
+
+# ── Rust / Tauri ──────────────────────────────────────────────
+# La carpeta target es donde Rust compila todo.
+# Ocupa varios GB — nunca va a git.
+src-tauri/target/
+src-tauri/gen/
+
+# ── Base de datos local ───────────────────────────────────────
+# La DB real vive en ~/.local/share/cafeteria-app/
+# Estos son archivos que SQLite crea en desarrollo/testing
+*.db
+*.db-wal
+*.db-shm
+
+# ── Editores ──────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# ── Entorno ───────────────────────────────────────────────────
+# .env.development y .env.production SÍ van a git (no tienen secretos)
+# Solo ignorar archivos con credenciales reales
+.env.local
+.env.*.local
+
+# ── Logs ─────────────────────────────────────────────────────
+logs/
+*.log
